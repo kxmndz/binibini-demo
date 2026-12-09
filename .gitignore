@@ -1,0 +1,7 @@
+.venv/
+.demo_checkpoints/
+weights/
+Notebooks/
+__pycache__/
+*.pyc
+*.pyo

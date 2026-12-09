@@ -1,0 +1,7 @@
+rich
+numpy
+scipy
+scikit-learn
+transformers
+safetensors
+torch
