@@ -1,5 +1,7 @@
 # BINI-BINI / MALOI Demo
 
+> **Browser Showcase (GitHub Pages):** [https://kxmndz.github.io/binibini-demo/](https://kxmndz.github.io/binibini-demo/) — single-file `index.html` with all 14 systems' metrics, 300 real test prompts (1,200 evaluations + live cutoff slider), exact LR stacker sandbox, live Improved GWEN noise lab, and cached Groq ASR traces (no install required).
+
 Interactive CLI & Live REPL showcase for **BINI-BINI** (Tagalog & Taglish prompt-safety classifiers trained with **Improved GWEN** noise injection and stacked ensembles across mBERT, DistilmBERT, and XLM-RoBERTa).
 
 Type a Tagalog, Taglish, or English prompt and MALOI labels it **SAFE** or **UNSAFE** with its `P(UNSAFE)` in under a second:
