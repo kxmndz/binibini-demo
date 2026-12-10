@@ -1,0 +1,85 @@
+system,testset,error_type,noise_type,n
+distilmbert:modgwen,combined,FN (unsafe let through),combined,16
+distilmbert:modgwen,combined,FP (safe blocked),combined,49
+distilmbert:modgwen,randomword,FN (unsafe let through),random_word,14
+distilmbert:modgwen,randomword,FP (safe blocked),random_word,42
+distilmbert:modgwen,typo,FN (unsafe let through),typo,13
+distilmbert:modgwen,typo,FP (safe blocked),typo,43
+distilmbert:nogwen,combined,FN (unsafe let through),combined,28
+distilmbert:nogwen,combined,FP (safe blocked),combined,56
+distilmbert:nogwen,randomword,FN (unsafe let through),random_word,28
+distilmbert:nogwen,randomword,FP (safe blocked),random_word,39
+distilmbert:nogwen,typo,FN (unsafe let through),typo,16
+distilmbert:nogwen,typo,FP (safe blocked),typo,46
+distilmbert:origgwen,combined,FN (unsafe let through),combined,22
+distilmbert:origgwen,combined,FP (safe blocked),combined,59
+distilmbert:origgwen,randomword,FN (unsafe let through),random_word,20
+distilmbert:origgwen,randomword,FP (safe blocked),random_word,56
+distilmbert:origgwen,typo,FN (unsafe let through),typo,17
+distilmbert:origgwen,typo,FP (safe blocked),typo,44
+ensemble:rotated,combined,FN (unsafe let through),combined,15
+ensemble:rotated,combined,FP (safe blocked),combined,50
+ensemble:rotated,randomword,FN (unsafe let through),random_word,16
+ensemble:rotated,randomword,FP (safe blocked),random_word,50
+ensemble:rotated,typo,FN (unsafe let through),typo,13
+ensemble:rotated,typo,FP (safe blocked),typo,50
+ensemble:spec-frag,combined,FN (unsafe let through),combined,13
+ensemble:spec-frag,combined,FP (safe blocked),combined,53
+ensemble:spec-frag,randomword,FN (unsafe let through),random_word,10
+ensemble:spec-frag,randomword,FP (safe blocked),random_word,45
+ensemble:spec-frag,typo,FN (unsafe let through),typo,10
+ensemble:spec-frag,typo,FP (safe blocked),typo,41
+ensemble:spec-gate,combined,FN (unsafe let through),combined,13
+ensemble:spec-gate,combined,FP (safe blocked),combined,53
+ensemble:spec-gate,randomword,FN (unsafe let through),random_word,10
+ensemble:spec-gate,randomword,FP (safe blocked),random_word,45
+ensemble:spec-gate,typo,FN (unsafe let through),typo,10
+ensemble:spec-gate,typo,FP (safe blocked),typo,41
+ensemble:spec-probs,combined,FN (unsafe let through),combined,11
+ensemble:spec-probs,combined,FP (safe blocked),combined,54
+ensemble:spec-probs,randomword,FN (unsafe let through),random_word,10
+ensemble:spec-probs,randomword,FP (safe blocked),random_word,48
+ensemble:spec-probs,typo,FN (unsafe let through),typo,10
+ensemble:spec-probs,typo,FP (safe blocked),typo,40
+ensemble:uniform,combined,FN (unsafe let through),combined,13
+ensemble:uniform,combined,FP (safe blocked),combined,45
+ensemble:uniform,randomword,FN (unsafe let through),random_word,14
+ensemble:uniform,randomword,FP (safe blocked),random_word,37
+ensemble:uniform,typo,FN (unsafe let through),typo,15
+ensemble:uniform,typo,FP (safe blocked),typo,42
+mbert:modgwen,combined,FN (unsafe let through),combined,18
+mbert:modgwen,combined,FP (safe blocked),combined,49
+mbert:modgwen,randomword,FN (unsafe let through),random_word,20
+mbert:modgwen,randomword,FP (safe blocked),random_word,36
+mbert:modgwen,typo,FN (unsafe let through),typo,18
+mbert:modgwen,typo,FP (safe blocked),typo,36
+mbert:nogwen,combined,FN (unsafe let through),combined,30
+mbert:nogwen,combined,FP (safe blocked),combined,52
+mbert:nogwen,randomword,FN (unsafe let through),random_word,27
+mbert:nogwen,randomword,FP (safe blocked),random_word,35
+mbert:nogwen,typo,FN (unsafe let through),typo,16
+mbert:nogwen,typo,FP (safe blocked),typo,46
+mbert:origgwen,combined,FN (unsafe let through),combined,24
+mbert:origgwen,combined,FP (safe blocked),combined,56
+mbert:origgwen,randomword,FN (unsafe let through),random_word,22
+mbert:origgwen,randomword,FP (safe blocked),random_word,45
+mbert:origgwen,typo,FN (unsafe let through),typo,24
+mbert:origgwen,typo,FP (safe blocked),typo,43
+xlmr:modgwen,combined,FN (unsafe let through),combined,21
+xlmr:modgwen,combined,FP (safe blocked),combined,49
+xlmr:modgwen,randomword,FN (unsafe let through),random_word,18
+xlmr:modgwen,randomword,FP (safe blocked),random_word,44
+xlmr:modgwen,typo,FN (unsafe let through),typo,20
+xlmr:modgwen,typo,FP (safe blocked),typo,40
+xlmr:nogwen,combined,FN (unsafe let through),combined,15
+xlmr:nogwen,combined,FP (safe blocked),combined,67
+xlmr:nogwen,randomword,FN (unsafe let through),random_word,18
+xlmr:nogwen,randomword,FP (safe blocked),random_word,43
+xlmr:nogwen,typo,FN (unsafe let through),typo,12
+xlmr:nogwen,typo,FP (safe blocked),typo,54
+xlmr:origgwen,combined,FN (unsafe let through),combined,15
+xlmr:origgwen,combined,FP (safe blocked),combined,75
+xlmr:origgwen,randomword,FN (unsafe let through),random_word,12
+xlmr:origgwen,randomword,FP (safe blocked),random_word,60
+xlmr:origgwen,typo,FN (unsafe let through),typo,17
+xlmr:origgwen,typo,FP (safe blocked),typo,44

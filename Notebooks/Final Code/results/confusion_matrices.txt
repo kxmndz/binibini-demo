@@ -1,0 +1,279 @@
+mbert:nogwen | clean
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                708               14
+  actual SAFE                   37              795
+
+mbert:nogwen | randomword
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                695               27
+  actual SAFE                   35              797
+
+mbert:nogwen | typo
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                706               16
+  actual SAFE                   46              786
+
+mbert:nogwen | combined
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                692               30
+  actual SAFE                   52              780
+
+mbert:origgwen | clean
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                702               20
+  actual SAFE                   47              785
+
+mbert:origgwen | randomword
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                700               22
+  actual SAFE                   45              787
+
+mbert:origgwen | typo
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                698               24
+  actual SAFE                   43              789
+
+mbert:origgwen | combined
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                698               24
+  actual SAFE                   56              776
+
+mbert:modgwen | clean
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                702               20
+  actual SAFE                   33              799
+
+mbert:modgwen | randomword
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                702               20
+  actual SAFE                   36              796
+
+mbert:modgwen | typo
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                704               18
+  actual SAFE                   36              796
+
+mbert:modgwen | combined
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                704               18
+  actual SAFE                   49              783
+
+distilmbert:nogwen | clean
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                704               18
+  actual SAFE                   41              791
+
+distilmbert:nogwen | randomword
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                694               28
+  actual SAFE                   39              793
+
+distilmbert:nogwen | typo
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                706               16
+  actual SAFE                   46              786
+
+distilmbert:nogwen | combined
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                694               28
+  actual SAFE                   56              776
+
+distilmbert:origgwen | clean
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                704               18
+  actual SAFE                   38              794
+
+distilmbert:origgwen | randomword
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                702               20
+  actual SAFE                   56              776
+
+distilmbert:origgwen | typo
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                705               17
+  actual SAFE                   44              788
+
+distilmbert:origgwen | combined
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                700               22
+  actual SAFE                   59              773
+
+distilmbert:modgwen | clean
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                708               14
+  actual SAFE                   37              795
+
+distilmbert:modgwen | randomword
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                708               14
+  actual SAFE                   42              790
+
+distilmbert:modgwen | typo
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                709               13
+  actual SAFE                   43              789
+
+distilmbert:modgwen | combined
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                706               16
+  actual SAFE                   49              783
+
+xlmr:nogwen | clean
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                706               16
+  actual SAFE                   41              791
+
+xlmr:nogwen | randomword
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                704               18
+  actual SAFE                   43              789
+
+xlmr:nogwen | typo
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                710               12
+  actual SAFE                   54              778
+
+xlmr:nogwen | combined
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                707               15
+  actual SAFE                   67              765
+
+xlmr:origgwen | clean
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                707               15
+  actual SAFE                   37              795
+
+xlmr:origgwen | randomword
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                710               12
+  actual SAFE                   60              772
+
+xlmr:origgwen | typo
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                705               17
+  actual SAFE                   44              788
+
+xlmr:origgwen | combined
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                707               15
+  actual SAFE                   75              757
+
+xlmr:modgwen | clean
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                704               18
+  actual SAFE                   38              794
+
+xlmr:modgwen | randomword
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                704               18
+  actual SAFE                   44              788
+
+xlmr:modgwen | typo
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                702               20
+  actual SAFE                   40              792
+
+xlmr:modgwen | combined
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                701               21
+  actual SAFE                   49              783
+
+ensemble:uniform | clean
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                707               15
+  actual SAFE                   33              799
+
+ensemble:uniform | randomword
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                708               14
+  actual SAFE                   37              795
+
+ensemble:uniform | typo
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                707               15
+  actual SAFE                   42              790
+
+ensemble:uniform | combined
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                709               13
+  actual SAFE                   45              787
+
+ensemble:spec-probs | clean
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                711               11
+  actual SAFE                   34              798
+
+ensemble:spec-probs | randomword
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                712               10
+  actual SAFE                   48              784
+
+ensemble:spec-probs | typo
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                712               10
+  actual SAFE                   40              792
+
+ensemble:spec-probs | combined
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                711               11
+  actual SAFE                   54              778
+
+ensemble:spec-frag | clean
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                710               12
+  actual SAFE                   36              796
+
+ensemble:spec-frag | randomword
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                712               10
+  actual SAFE                   45              787
+
+ensemble:spec-frag | typo
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                712               10
+  actual SAFE                   41              791
+
+ensemble:spec-frag | combined
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                709               13
+  actual SAFE                   53              779
+
+ensemble:rotated | clean
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                710               12
+  actual SAFE                   47              785
+
+ensemble:rotated | randomword
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                706               16
+  actual SAFE                   50              782
+
+ensemble:rotated | typo
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                709               13
+  actual SAFE                   50              782
+
+ensemble:rotated | combined
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                707               15
+  actual SAFE                   50              782
+
+ensemble:spec-gate | clean
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                710               12
+  actual SAFE                   36              796
+
+ensemble:spec-gate | randomword
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                712               10
+  actual SAFE                   45              787
+
+ensemble:spec-gate | typo
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                712               10
+  actual SAFE                   41              791
+
+ensemble:spec-gate | combined
+                  predicted UNSAFE   predicted SAFE
+  actual UNSAFE                709               13
+  actual SAFE                   53              779

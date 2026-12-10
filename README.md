@@ -209,4 +209,19 @@ To uninstall the Windows `.bat` setup, delete `C:\Users\<your name>\binibini-dem
 
 ---
 
+---
+
+## Training Code & Notebooks
+
+All training, evaluation, and noise-generation notebooks (with saved outputs and result tables) are in [`Notebooks/Final Code/`](Notebooks/Final%20Code/README.md):
+
+- **Stage 1 (Noise Pool & Noisy Test Sets):** `noise_pool_and_noisy_test_sets.ipynb`
+- **Stage 3 (Single Classifiers — No GWEN, Original GWEN, Improved GWEN):** `BINI_Stage3_mBERT_Training.ipynb`, `BINI_Stage3_DistilmBERT_Training.ipynb`, `bini-stage3-xlm-roberta-training.ipynb`
+- **Stage 3B (Ensemble & OOF Runs):** `BINI_Stage3B_mBERT_Ensemble.ipynb`, `bini-stage-3b-distilmbert-ensemble.ipynb`, `bini-stage-3b-xlm-roberta-ensemble.ipynb`
+- **Metrics, Cutoffs, Stackers & Significance Tests:** `BINI_Notebook3A_Metrics.ipynb`
+- **Attack Success Rate (Groq):** `05B_Groq_ASR_Evaluation.ipynb`
+- **Result Tables:** `Notebooks/Final Code/results/`
+
+---
+
 *Demo code by Kyran ([kxmndz/binibini-demo](https://github.com/kxmndz/binibini-demo)). BINI-BINI: Benchmarking Inclusive Neural Intelligence by Improving Noise Injection, CS ELEC 3A NLP, Group 2, 4CSA, UST.*

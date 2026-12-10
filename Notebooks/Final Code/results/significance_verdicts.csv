@@ -1,0 +1,301 @@
+family,A,B,testset,metric,seeds_tested,mean_diff,max_p_holm,verdict
+GWEN effect,distilmbert:modgwen,distilmbert:nogwen,clean,FNR,1,-0.005540166204986152,1.0,no consistent significant difference
+GWEN effect,distilmbert:modgwen,distilmbert:nogwen,clean,FPR,1,-0.0048076923076923045,1.0,no consistent significant difference
+GWEN effect,distilmbert:modgwen,distilmbert:nogwen,clean,macro_f1,1,0.005164191119934269,1.0,no consistent significant difference
+GWEN effect,distilmbert:modgwen,distilmbert:nogwen,combined,FNR,1,-0.016620498614958446,1.0,no consistent significant difference
+GWEN effect,distilmbert:modgwen,distilmbert:nogwen,combined,FPR,1,-0.008413461538461536,1.0,no consistent significant difference
+GWEN effect,distilmbert:modgwen,distilmbert:nogwen,combined,macro_f1,1,0.012274492539546822,1.0,no consistent significant difference
+GWEN effect,distilmbert:modgwen,distilmbert:nogwen,randomword,FNR,1,-0.019390581717451522,0.27157284271572846,no consistent significant difference
+GWEN effect,distilmbert:modgwen,distilmbert:nogwen,randomword,FPR,1,0.003605769230769232,1.0,no consistent significant difference
+GWEN effect,distilmbert:modgwen,distilmbert:nogwen,randomword,macro_f1,1,0.007153584125079826,1.0,no consistent significant difference
+GWEN effect,distilmbert:modgwen,distilmbert:nogwen,typo,FNR,1,-0.004155124653739611,1.0,no consistent significant difference
+GWEN effect,distilmbert:modgwen,distilmbert:nogwen,typo,FPR,1,-0.003605769230769232,1.0,no consistent significant difference
+GWEN effect,distilmbert:modgwen,distilmbert:nogwen,typo,macro_f1,1,0.003871263466798558,1.0,no consistent significant difference
+GWEN effect,distilmbert:modgwen,distilmbert:origgwen,clean,FNR,1,-0.005540166204986152,1.0,no consistent significant difference
+GWEN effect,distilmbert:modgwen,distilmbert:origgwen,clean,FPR,1,-0.0012019230769230727,1.0,no consistent significant difference
+GWEN effect,distilmbert:modgwen,distilmbert:origgwen,clean,macro_f1,1,0.00323559484084579,1.0,no consistent significant difference
+GWEN effect,distilmbert:modgwen,distilmbert:origgwen,combined,FNR,1,-0.008310249307479225,1.0,no consistent significant difference
+GWEN effect,distilmbert:modgwen,distilmbert:origgwen,combined,FPR,1,-0.012019230769230768,1.0,no consistent significant difference
+GWEN effect,distilmbert:modgwen,distilmbert:origgwen,combined,macro_f1,1,0.010308339855470416,1.0,no consistent significant difference
+GWEN effect,distilmbert:modgwen,distilmbert:origgwen,randomword,FNR,1,-0.008310249307479225,1.0,no consistent significant difference
+GWEN effect,distilmbert:modgwen,distilmbert:origgwen,randomword,FPR,1,-0.016826923076923073,1.0,no consistent significant difference
+GWEN effect,distilmbert:modgwen,distilmbert:origgwen,randomword,macro_f1,1,0.012880545461336323,0.6299370062993701,no consistent significant difference
+GWEN effect,distilmbert:modgwen,distilmbert:origgwen,typo,FNR,1,-0.005540166204986149,1.0,no consistent significant difference
+GWEN effect,distilmbert:modgwen,distilmbert:origgwen,typo,FPR,1,-0.0012019230769230796,1.0,no consistent significant difference
+GWEN effect,distilmbert:modgwen,distilmbert:origgwen,typo,macro_f1,1,0.003234045318620704,1.0,no consistent significant difference
+GWEN effect,mbert:modgwen,mbert:nogwen,clean,FNR,1,0.008310249307479225,1.0,no consistent significant difference
+GWEN effect,mbert:modgwen,mbert:nogwen,clean,FPR,1,-0.004807692307692311,1.0,no consistent significant difference
+GWEN effect,mbert:modgwen,mbert:nogwen,clean,macro_f1,1,-0.0013172175187339263,1.0,no consistent significant difference
+GWEN effect,mbert:modgwen,mbert:nogwen,combined,FNR,1,-0.016620498614958446,1.0,no consistent significant difference
+GWEN effect,mbert:modgwen,mbert:nogwen,combined,FPR,1,-0.003605769230769232,1.0,no consistent significant difference
+GWEN effect,mbert:modgwen,mbert:nogwen,combined,macro_f1,1,0.009710552075802292,1.0,no consistent significant difference
+GWEN effect,mbert:modgwen,mbert:nogwen,randomword,FNR,1,-0.00969529085872576,1.0,no consistent significant difference
+GWEN effect,mbert:modgwen,mbert:nogwen,randomword,FPR,1,0.0012019230769230727,1.0,no consistent significant difference
+GWEN effect,mbert:modgwen,mbert:nogwen,randomword,macro_f1,1,0.003901295568321528,1.0,no consistent significant difference
+GWEN effect,mbert:modgwen,mbert:nogwen,typo,FNR,1,0.002770083102493076,1.0,no consistent significant difference
+GWEN effect,mbert:modgwen,mbert:nogwen,typo,FPR,1,-0.012019230769230768,1.0,no consistent significant difference
+GWEN effect,mbert:modgwen,mbert:nogwen,typo,macro_f1,1,0.005131801379283818,1.0,no consistent significant difference
+GWEN effect,mbert:modgwen,mbert:origgwen,clean,FNR,1,0.0,1.0,no consistent significant difference
+GWEN effect,mbert:modgwen,mbert:origgwen,clean,FPR,1,-0.01682692307692308,1.0,no consistent significant difference
+GWEN effect,mbert:modgwen,mbert:origgwen,clean,macro_f1,1,0.008998951374511677,1.0,no consistent significant difference
+GWEN effect,mbert:modgwen,mbert:origgwen,combined,FNR,1,-0.008310249307479225,1.0,no consistent significant difference
+GWEN effect,mbert:modgwen,mbert:origgwen,combined,FPR,1,-0.008413461538461536,1.0,no consistent significant difference
+GWEN effect,mbert:modgwen,mbert:origgwen,combined,macro_f1,1,0.008383819825521055,1.0,no consistent significant difference
+GWEN effect,mbert:modgwen,mbert:origgwen,randomword,FNR,1,-0.002770083102493076,1.0,no consistent significant difference
+GWEN effect,mbert:modgwen,mbert:origgwen,randomword,FPR,1,-0.010817307692307696,1.0,no consistent significant difference
+GWEN effect,mbert:modgwen,mbert:origgwen,randomword,macro_f1,1,0.00708172717553146,1.0,no consistent significant difference
+GWEN effect,mbert:modgwen,mbert:origgwen,typo,FNR,1,-0.008310249307479225,1.0,no consistent significant difference
+GWEN effect,mbert:modgwen,mbert:origgwen,typo,FPR,1,-0.008413461538461536,1.0,no consistent significant difference
+GWEN effect,mbert:modgwen,mbert:origgwen,typo,macro_f1,1,0.008391641674137085,1.0,no consistent significant difference
+GWEN effect,xlmr:modgwen,xlmr:nogwen,clean,FNR,1,0.002770083102493076,1.0,no consistent significant difference
+GWEN effect,xlmr:modgwen,xlmr:nogwen,clean,FPR,1,-0.003605769230769232,1.0,no consistent significant difference
+GWEN effect,xlmr:modgwen,xlmr:nogwen,clean,macro_f1,1,0.0006322914156855486,1.0,no consistent significant difference
+GWEN effect,xlmr:modgwen,xlmr:nogwen,combined,FNR,1,0.008310249307479225,1.0,no consistent significant difference
+GWEN effect,xlmr:modgwen,xlmr:nogwen,combined,FPR,1,-0.02163461538461539,1.0,no consistent significant difference
+GWEN effect,xlmr:modgwen,xlmr:nogwen,combined,macro_f1,1,0.00766984334364984,1.0,no consistent significant difference
+GWEN effect,xlmr:modgwen,xlmr:nogwen,randomword,FNR,1,0.0,1.0,no consistent significant difference
+GWEN effect,xlmr:modgwen,xlmr:nogwen,randomword,FPR,1,0.0012019230769230796,1.0,no consistent significant difference
+GWEN effect,xlmr:modgwen,xlmr:nogwen,randomword,macro_f1,1,-0.0006426230117250187,1.0,no consistent significant difference
+GWEN effect,xlmr:modgwen,xlmr:nogwen,typo,FNR,1,0.011080332409972297,1.0,no consistent significant difference
+GWEN effect,xlmr:modgwen,xlmr:nogwen,typo,FPR,1,-0.01682692307692308,1.0,no consistent significant difference
+GWEN effect,xlmr:modgwen,xlmr:nogwen,typo,macro_f1,1,0.0038125421462914533,1.0,no consistent significant difference
+GWEN effect,xlmr:modgwen,xlmr:origgwen,clean,FNR,1,0.004155124653739614,1.0,no consistent significant difference
+GWEN effect,xlmr:modgwen,xlmr:origgwen,clean,FPR,1,0.0012019230769230727,1.0,no consistent significant difference
+GWEN effect,xlmr:modgwen,xlmr:origgwen,clean,macro_f1,1,-0.0025876306319241316,1.0,no consistent significant difference
+GWEN effect,xlmr:modgwen,xlmr:origgwen,combined,FNR,1,0.008310249307479225,1.0,no consistent significant difference
+GWEN effect,xlmr:modgwen,xlmr:origgwen,combined,FPR,1,-0.03125,0.039996000399960006,A better
+GWEN effect,xlmr:modgwen,xlmr:origgwen,combined,macro_f1,1,0.012804258664021906,1.0,no consistent significant difference
+GWEN effect,xlmr:modgwen,xlmr:origgwen,randomword,FNR,1,0.008310249307479225,1.0,no consistent significant difference
+GWEN effect,xlmr:modgwen,xlmr:origgwen,randomword,FPR,1,-0.019230769230769225,1.0,no consistent significant difference
+GWEN effect,xlmr:modgwen,xlmr:origgwen,randomword,macro_f1,1,0.006391959750181475,1.0,no consistent significant difference
+GWEN effect,xlmr:modgwen,xlmr:origgwen,typo,FNR,1,0.004155124653739611,1.0,no consistent significant difference
+GWEN effect,xlmr:modgwen,xlmr:origgwen,typo,FPR,1,-0.0048076923076923045,1.0,no consistent significant difference
+GWEN effect,xlmr:modgwen,xlmr:origgwen,typo,macro_f1,1,0.0006258592142378561,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:rotated,clean,FNR,1,0.0,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:rotated,clean,FPR,1,-0.013221153846153848,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:rotated,clean,macro_f1,1,0.007072258705301704,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:rotated,combined,FNR,1,-0.0027700831024930726,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:rotated,combined,FPR,1,0.003605769230769225,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:rotated,combined,macro_f1,1,-0.0006321967290325858,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:rotated,randomword,FNR,1,-0.008310249307479225,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:rotated,randomword,FPR,1,-0.006009615384615384,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:rotated,randomword,macro_f1,1,0.0070977015657790465,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:rotated,typo,FNR,1,-0.004155124653739614,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:rotated,typo,FPR,1,-0.010817307692307696,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:rotated,typo,macro_f1,1,0.007726631969134035,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:spec-gate,clean,FNR,1,0.0,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:spec-gate,clean,FPR,1,0.0,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:spec-gate,clean,macro_f1,1,0.0,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:spec-gate,combined,FNR,1,0.0,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:spec-gate,combined,FPR,1,0.0,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:spec-gate,combined,macro_f1,1,0.0,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:spec-gate,randomword,FNR,1,0.0,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:spec-gate,randomword,FPR,1,0.0,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:spec-gate,randomword,macro_f1,1,0.0,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:spec-gate,typo,FNR,1,0.0,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:spec-gate,typo,FPR,1,0.0,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:spec-gate,typo,macro_f1,1,0.0,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:spec-probs,clean,FNR,1,0.001385041551246538,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:spec-probs,clean,FPR,1,0.0024038461538461522,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:spec-probs,clean,macro_f1,1,-0.0019343451337959783,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:spec-probs,combined,FNR,1,0.002770083102493076,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:spec-probs,combined,FPR,1,-0.0012019230769230865,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:spec-probs,combined,macro_f1,1,-0.0006519554787827175,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:spec-probs,randomword,FNR,1,0.0,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:spec-probs,randomword,FPR,1,-0.003605769230769232,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:spec-probs,randomword,macro_f1,1,0.0019281627382042865,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:spec-probs,typo,FNR,1,0.0,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:spec-probs,typo,FPR,1,0.0012019230769230727,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:spec-probs,typo,macro_f1,1,-0.0006430384239910492,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:uniform,clean,FNR,1,-0.004155124653739611,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:uniform,clean,FPR,1,0.003605769230769232,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:uniform,clean,macro_f1,1,1.3750433732306888e-05,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:uniform,combined,FNR,1,0.0,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:uniform,combined,FPR,1,0.009615384615384609,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:uniform,combined,macro_f1,1,-0.0051400894897315474,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:uniform,randomword,FNR,1,-0.005540166204986149,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:uniform,randomword,FPR,1,0.009615384615384616,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:uniform,randomword,macro_f1,1,-0.002553448371097944,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:uniform,typo,FNR,1,-0.006925207756232687,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:uniform,typo,FPR,1,-0.0012019230769230796,1.0,no consistent significant difference
+ablation vs Config 4,ensemble:spec-frag,ensemble:uniform,typo,macro_f1,1,0.00388090395648355,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,distilmbert:modgwen,clean,FNR,1,-0.0027700831024930726,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,distilmbert:modgwen,clean,FPR,1,0.012019230769230768,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,distilmbert:modgwen,clean,macro_f1,1,-0.005133460499147202,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,distilmbert:modgwen,combined,FNR,1,-0.001385041551246538,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,distilmbert:modgwen,combined,FPR,1,0.0012019230769230796,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,distilmbert:modgwen,combined,macro_f1,1,5.290713446126638e-06,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,distilmbert:modgwen,randomword,FNR,1,0.002770083102493076,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,distilmbert:modgwen,randomword,FPR,1,0.009615384615384616,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,distilmbert:modgwen,randomword,macro_f1,1,-0.006436214770594084,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,distilmbert:modgwen,typo,FNR,1,0.0,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,distilmbert:modgwen,typo,FPR,1,0.008413461538461543,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,distilmbert:modgwen,typo,macro_f1,1,-0.004498406926326304,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,mbert:modgwen,clean,FNR,1,-0.011080332409972297,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,mbert:modgwen,clean,FPR,1,0.01682692307692308,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,mbert:modgwen,clean,macro_f1,1,-0.003816242980413276,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,mbert:modgwen,combined,FNR,1,-0.004155124653739614,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,mbert:modgwen,combined,FPR,1,0.0012019230769230796,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,mbert:modgwen,combined,macro_f1,1,0.0013010580179566578,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,mbert:modgwen,randomword,FNR,1,-0.005540166204986149,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,mbert:modgwen,randomword,FPR,1,0.01682692307692308,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,mbert:modgwen,randomword,macro_f1,1,-0.006404494872540134,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,mbert:modgwen,typo,FNR,1,-0.006925207756232687,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,mbert:modgwen,typo,FPR,1,0.01682692307692308,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,mbert:modgwen,typo,macro_f1,1,-0.005758944838811564,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,xlmr:modgwen,clean,FNR,1,-0.008310249307479225,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,xlmr:modgwen,clean,FPR,1,0.010817307692307696,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,xlmr:modgwen,clean,macro_f1,1,-0.001897865658301412,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,xlmr:modgwen,combined,FNR,1,-0.008310249307479225,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,xlmr:modgwen,combined,FPR,1,0.0012019230769230796,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,xlmr:modgwen,combined,macro_f1,1,0.0032456198640272715,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,xlmr:modgwen,randomword,FNR,1,-0.002770083102493076,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,xlmr:modgwen,randomword,FPR,1,0.007211538461538464,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,xlmr:modgwen,randomword,macro_f1,1,-0.002558914026788206,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,xlmr:modgwen,typo,FNR,1,-0.00969529085872576,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,xlmr:modgwen,typo,FPR,1,0.012019230769230768,1.0,no consistent significant difference
+ensemble vs single,ensemble:rotated,xlmr:modgwen,typo,macro_f1,1,-0.0018902208219434558,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,distilmbert:modgwen,clean,FNR,1,-0.0027700831024930726,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,distilmbert:modgwen,clean,FPR,1,-0.0012019230769230796,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,distilmbert:modgwen,clean,macro_f1,1,0.0019387982061545017,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,distilmbert:modgwen,combined,FNR,1,-0.004155124653739611,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,distilmbert:modgwen,combined,FPR,1,0.0048076923076923045,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,distilmbert:modgwen,combined,macro_f1,1,-0.0006269060155864592,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,distilmbert:modgwen,randomword,FNR,1,-0.005540166204986149,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,distilmbert:modgwen,randomword,FPR,1,0.003605769230769232,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,distilmbert:modgwen,randomword,macro_f1,1,0.0006614867951849623,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,distilmbert:modgwen,typo,FNR,1,-0.004155124653739614,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,distilmbert:modgwen,typo,FPR,1,-0.0024038461538461522,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,distilmbert:modgwen,typo,macro_f1,1,0.003228225042807731,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,mbert:modgwen,clean,FNR,1,-0.011080332409972297,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,mbert:modgwen,clean,FPR,1,0.003605769230769232,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,mbert:modgwen,clean,macro_f1,1,0.003256015724888428,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,mbert:modgwen,combined,FNR,1,-0.006925207756232687,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,mbert:modgwen,combined,FPR,1,0.0048076923076923045,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,mbert:modgwen,combined,macro_f1,1,0.0006688612889240719,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,mbert:modgwen,randomword,FNR,1,-0.013850415512465374,0.12998700129987,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,mbert:modgwen,randomword,FPR,1,0.010817307692307696,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,mbert:modgwen,randomword,macro_f1,1,0.0006932066932389125,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,mbert:modgwen,typo,FNR,1,-0.011080332409972301,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,mbert:modgwen,typo,FPR,1,0.006009615384615384,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,mbert:modgwen,typo,macro_f1,1,0.0019676871303224708,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,xlmr:modgwen,clean,FNR,1,-0.008310249307479225,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,xlmr:modgwen,clean,FPR,1,-0.0024038461538461522,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,xlmr:modgwen,clean,macro_f1,1,0.005174393047000292,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,xlmr:modgwen,combined,FNR,1,-0.011080332409972297,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,xlmr:modgwen,combined,FPR,1,0.0048076923076923045,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,xlmr:modgwen,combined,macro_f1,1,0.0026134231349946857,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,xlmr:modgwen,randomword,FNR,1,-0.011080332409972301,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,xlmr:modgwen,randomword,FPR,1,0.0012019230769230796,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,xlmr:modgwen,randomword,macro_f1,1,0.0045387875389908405,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,xlmr:modgwen,typo,FNR,1,-0.013850415512465374,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,xlmr:modgwen,typo,FPR,1,0.0012019230769230727,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-frag,xlmr:modgwen,typo,macro_f1,1,0.005836411147190579,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,distilmbert:modgwen,clean,FNR,1,-0.0027700831024930726,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,distilmbert:modgwen,clean,FPR,1,-0.0012019230769230796,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,distilmbert:modgwen,clean,macro_f1,1,0.0019387982061545017,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,distilmbert:modgwen,combined,FNR,1,-0.004155124653739611,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,distilmbert:modgwen,combined,FPR,1,0.0048076923076923045,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,distilmbert:modgwen,combined,macro_f1,1,-0.0006269060155864592,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,distilmbert:modgwen,randomword,FNR,1,-0.005540166204986149,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,distilmbert:modgwen,randomword,FPR,1,0.003605769230769232,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,distilmbert:modgwen,randomword,macro_f1,1,0.0006614867951849623,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,distilmbert:modgwen,typo,FNR,1,-0.004155124653739614,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,distilmbert:modgwen,typo,FPR,1,-0.0024038461538461522,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,distilmbert:modgwen,typo,macro_f1,1,0.003228225042807731,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,mbert:modgwen,clean,FNR,1,-0.011080332409972297,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,mbert:modgwen,clean,FPR,1,0.003605769230769232,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,mbert:modgwen,clean,macro_f1,1,0.003256015724888428,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,mbert:modgwen,combined,FNR,1,-0.006925207756232687,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,mbert:modgwen,combined,FPR,1,0.0048076923076923045,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,mbert:modgwen,combined,macro_f1,1,0.0006688612889240719,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,mbert:modgwen,randomword,FNR,1,-0.013850415512465374,0.13858614138586142,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,mbert:modgwen,randomword,FPR,1,0.010817307692307696,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,mbert:modgwen,randomword,macro_f1,1,0.0006932066932389125,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,mbert:modgwen,typo,FNR,1,-0.011080332409972301,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,mbert:modgwen,typo,FPR,1,0.006009615384615384,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,mbert:modgwen,typo,macro_f1,1,0.0019676871303224708,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,xlmr:modgwen,clean,FNR,1,-0.008310249307479225,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,xlmr:modgwen,clean,FPR,1,-0.0024038461538461522,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,xlmr:modgwen,clean,macro_f1,1,0.005174393047000292,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,xlmr:modgwen,combined,FNR,1,-0.011080332409972297,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,xlmr:modgwen,combined,FPR,1,0.0048076923076923045,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,xlmr:modgwen,combined,macro_f1,1,0.0026134231349946857,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,xlmr:modgwen,randomword,FNR,1,-0.011080332409972301,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,xlmr:modgwen,randomword,FPR,1,0.0012019230769230796,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,xlmr:modgwen,randomword,macro_f1,1,0.0045387875389908405,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,xlmr:modgwen,typo,FNR,1,-0.013850415512465374,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,xlmr:modgwen,typo,FPR,1,0.0012019230769230727,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-gate,xlmr:modgwen,typo,macro_f1,1,0.005836411147190579,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,distilmbert:modgwen,clean,FNR,1,-0.004155124653739611,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,distilmbert:modgwen,clean,FPR,1,-0.003605769230769232,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,distilmbert:modgwen,clean,macro_f1,1,0.00387314333995048,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,distilmbert:modgwen,combined,FNR,1,-0.006925207756232687,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,distilmbert:modgwen,combined,FPR,1,0.006009615384615391,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,distilmbert:modgwen,combined,macro_f1,1,2.5049463196258337e-05,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,distilmbert:modgwen,randomword,FNR,1,-0.005540166204986149,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,distilmbert:modgwen,randomword,FPR,1,0.007211538461538464,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,distilmbert:modgwen,randomword,macro_f1,1,-0.0012666759430193242,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,distilmbert:modgwen,typo,FNR,1,-0.004155124653739614,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,distilmbert:modgwen,typo,FPR,1,-0.003605769230769225,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,distilmbert:modgwen,typo,macro_f1,1,0.00387126346679878,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,mbert:modgwen,clean,FNR,1,-0.012465373961218836,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,mbert:modgwen,clean,FPR,1,0.0012019230769230796,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,mbert:modgwen,clean,macro_f1,1,0.005190360858684406,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,mbert:modgwen,combined,FNR,1,-0.009695290858725763,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,mbert:modgwen,combined,FPR,1,0.006009615384615391,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,mbert:modgwen,combined,macro_f1,1,0.0013208167677067895,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,mbert:modgwen,randomword,FNR,1,-0.013850415512465374,0.24497550244975505,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,mbert:modgwen,randomword,FPR,1,0.014423076923076927,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,mbert:modgwen,randomword,macro_f1,1,-0.001234956044965374,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,mbert:modgwen,typo,FNR,1,-0.011080332409972301,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,mbert:modgwen,typo,FPR,1,0.004807692307692311,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,mbert:modgwen,typo,macro_f1,1,0.00261072555431352,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,xlmr:modgwen,clean,FNR,1,-0.009695290858725763,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,xlmr:modgwen,clean,FPR,1,-0.0048076923076923045,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,xlmr:modgwen,clean,macro_f1,1,0.00710873818079627,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,xlmr:modgwen,combined,FNR,1,-0.013850415512465374,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,xlmr:modgwen,combined,FPR,1,0.006009615384615391,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,xlmr:modgwen,combined,macro_f1,1,0.0032653786137774032,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,xlmr:modgwen,randomword,FNR,1,-0.011080332409972301,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,xlmr:modgwen,randomword,FPR,1,0.004807692307692311,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,xlmr:modgwen,randomword,macro_f1,1,0.002610624800786554,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,xlmr:modgwen,typo,FNR,1,-0.013850415512465374,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,xlmr:modgwen,typo,FPR,1,0.0,1.0,no consistent significant difference
+ensemble vs single,ensemble:spec-probs,xlmr:modgwen,typo,macro_f1,1,0.006479449571181628,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,distilmbert:modgwen,clean,FNR,1,0.001385041551246538,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,distilmbert:modgwen,clean,FPR,1,-0.004807692307692311,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,distilmbert:modgwen,clean,macro_f1,1,0.0019250477724221948,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,distilmbert:modgwen,combined,FNR,1,-0.004155124653739611,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,distilmbert:modgwen,combined,FPR,1,-0.0048076923076923045,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,distilmbert:modgwen,combined,macro_f1,1,0.004513183474145088,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,distilmbert:modgwen,randomword,FNR,1,0.0,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,distilmbert:modgwen,randomword,FPR,1,-0.006009615384615384,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,distilmbert:modgwen,randomword,macro_f1,1,0.003214935166282906,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,distilmbert:modgwen,typo,FNR,1,0.0027700831024930726,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,distilmbert:modgwen,typo,FPR,1,-0.0012019230769230727,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,distilmbert:modgwen,typo,macro_f1,1,-0.0006526789136758193,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,mbert:modgwen,clean,FNR,1,-0.006925207756232687,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,mbert:modgwen,clean,FPR,1,0.0,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,mbert:modgwen,clean,macro_f1,1,0.003242265291156121,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,mbert:modgwen,combined,FNR,1,-0.006925207756232687,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,mbert:modgwen,combined,FPR,1,-0.0048076923076923045,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,mbert:modgwen,combined,macro_f1,1,0.005808950778655619,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,mbert:modgwen,randomword,FNR,1,-0.008310249307479225,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,mbert:modgwen,randomword,FPR,1,0.0012019230769230796,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,mbert:modgwen,randomword,macro_f1,1,0.0032466550643368564,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,mbert:modgwen,typo,FNR,1,-0.004155124653739614,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,mbert:modgwen,typo,FPR,1,0.007211538461538464,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,mbert:modgwen,typo,macro_f1,1,-0.0019132168261610794,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,xlmr:modgwen,clean,FNR,1,-0.004155124653739614,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,xlmr:modgwen,clean,FPR,1,-0.006009615384615384,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,xlmr:modgwen,clean,macro_f1,1,0.005160642613267985,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,xlmr:modgwen,combined,FNR,1,-0.011080332409972297,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,xlmr:modgwen,combined,FPR,1,-0.0048076923076923045,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,xlmr:modgwen,combined,macro_f1,1,0.007753512624726233,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,xlmr:modgwen,randomword,FNR,1,-0.005540166204986152,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,xlmr:modgwen,randomword,FPR,1,-0.008413461538461536,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,xlmr:modgwen,randomword,macro_f1,1,0.007092235910088784,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,xlmr:modgwen,typo,FNR,1,-0.006925207756232687,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,xlmr:modgwen,typo,FPR,1,0.0024038461538461522,1.0,no consistent significant difference
+ensemble vs single,ensemble:uniform,xlmr:modgwen,typo,macro_f1,1,0.0019555071907070287,1.0,no consistent significant difference
